@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gStone Apps</title>
+  <meta name="description" content="Simple, practical, open-source desktop apps built using the KISS method. No ads, no accounts, no tracking.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/gstone-logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/gstone-logo-500.png">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("gstone-theme");
+        var theme = saved === "light" || saved === "dark"
+          ? saved
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#apps">Skip to apps</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <div class="brand">
+        <img class="brand-logo" src="assets/gstone-logo.svg" width="72" height="72" alt="">
+        <div>
+          <h1>gStone Apps</h1>
+          <p class="tagline">Simple, practical, open-source desktop apps built using the <strong>KISS method (Keep It Simple Stupid)</strong>. Nothing flash — they just have to work. No ads, no accounts, no tracking.</p>
+        </div>
+      </div>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false">
+        <span class="theme-toggle-label">Dark theme</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap" id="apps" aria-labelledby="apps-heading">
+      <h2 id="apps-heading" class="visually-hidden">Apps</h2>
+      <div class="app-grid">
+
+        <article class="card">
+          <div class="card-media">
+            <img class="shot shot-dark" src="assets/gstone-sound-equaliser-dark.png" width="760" height="692" alt="gStone Sound Equaliser in the dark theme, showing the 10-band sliders, balance control, and presets.">
+            <img class="shot shot-light" src="assets/gstone-sound-equaliser-light.png" width="760" height="692" alt="gStone Sound Equaliser in the light theme, showing the 10-band sliders, balance control, and presets.">
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <img class="app-icon" src="assets/gstone-sound-equaliser-256.png" width="56" height="56" alt="">
+              <h3>gStone Sound Equaliser</h3>
+            </div>
+            <ul class="badges">
+              <li>Linux</li>
+              <li>PipeWire</li>
+              <li>AppImage</li>
+              <li>GPLv3</li>
+            </ul>
+            <p>Lightweight, set-and-forget 10-band system-wide sound equaliser and Left/Right balance control with 9 customisable presets and smooth, click-free switching.</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/gstone-apps/gstone-sound-equaliser/releases/latest">Download (v1.10)</a>
+              <a class="btn" href="https://github.com/gstone-apps/gstone-sound-equaliser">GitHub</a>
+              <a class="btn" href="https://www.appimagehub.com/p/2385585/">AppImageHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img class="shot" src="assets/gstone-sticky-notes.png" width="1740" height="730" alt="Several gStone Sticky Notes windows in different colours on a desktop.">
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <img class="app-icon" src="assets/gstone-sticky-notes.svg" width="56" height="56" alt="">
+              <h3>gStone Sticky Notes</h3>
+            </div>
+            <ul class="badges">
+              <li>Linux</li>
+              <li>AppImage</li>
+            </ul>
+            <p>Free, feature-rich desktop sticky notes for Linux — fast, clean, and stays out of your way until you need it.</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/gstone-apps/gstone-sticky-notes/releases/latest">Download (v1.34.8)</a>
+              <a class="btn" href="https://github.com/gstone-apps/gstone-sticky-notes">GitHub</a>
+              <a class="btn" href="https://www.appimagehub.com/p/2384737/">AppImageHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img class="shot" src="assets/gstone-wot-replay-player.png" width="977" height="667" alt="gStone WoT Replay Player listing replay files with date, map, tank, and file name columns.">
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <img class="app-icon" src="assets/gstone-wot-replay-player.svg" width="56" height="56" alt="">
+              <h3>gStone WoT Replay Player</h3>
+            </div>
+            <ul class="badges">
+              <li>Linux</li>
+              <li>Windows</li>
+            </ul>
+            <p>Simple desktop app to browse, filter, and play World of Tanks replay files without hunting through folders. <em>(Not associated with Wargaming.)</em></p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/gstone-apps/gstone-wot-replay-player/releases">Releases (Linux &amp; Windows)</a>
+              <a class="btn" href="https://github.com/gstone-apps/gstone-wot-replay-player">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media card-media-panel">
+            <img class="app-icon app-icon-large" src="assets/gstone-ip-widget.svg" width="96" height="96" alt="">
+            <img class="panel-shot" src="assets/gstone-ip-widget.png" width="256" height="51" alt="gStone IP Widget on a desktop panel, showing an IPv4 address.">
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <img class="app-icon" src="assets/gstone-ip-widget.svg" width="56" height="56" alt="">
+              <h3>gStone IP Widget</h3>
+            </div>
+            <ul class="badges">
+              <li>Linux</li>
+              <li>KDE Plasma 6</li>
+            </ul>
+            <p>Clean KDE Plasma 6 panel widget that shows your Wi-Fi, LAN, and Tailscale IPv4 addresses at a glance.</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/gstone-apps/gstone-ip-widget/releases">Releases</a>
+              <a class="btn" href="https://github.com/gstone-apps/gstone-ip-widget">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="wrap how-built" aria-labelledby="how-built-heading">
+      <h2 id="how-built-heading" class="visually-hidden">How these apps are built</h2>
+      <p><strong>How these apps are built:</strong> I design and test every app myself, with Cursor and Grok Bot helping write and review the code. Every release is checked by two separate systems, tested on clean machines before it goes up, and the full source code is open on GitHub for anyone to inspect.</p>
+    </section>
+
+    <section class="wrap support" aria-labelledby="support-heading">
+      <h2 id="support-heading">Support &amp; feedback</h2>
+      <p><a href="mailto:gstoneapps@protonmail.com">gstoneapps@protonmail.com</a></p>
+      <p>If you care to support my work, it would be greatly appreciated.</p>
+      <p><a class="btn btn-primary" href="https://ko-fi.com/fletchgstoneapps">Buy me a coffee</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Wayne Fletcher (gStone)</p>
+      <p><a href="https://github.com/gstone-apps">github.com/gstone-apps</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var button = document.getElementById("theme-toggle");
+      var label = button.querySelector(".theme-toggle-label");
+
+      function currentTheme() {
+        return root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      }
+
+      function applyTheme(theme, persist) {
+        root.setAttribute("data-theme", theme);
+        var dark = theme === "dark";
+        button.setAttribute("aria-pressed", dark ? "true" : "false");
+        label.textContent = dark ? "Light theme" : "Dark theme";
+        if (persist) {
+          try { localStorage.setItem("gstone-theme", theme); } catch (e) {}
+        }
+      }
+
+      applyTheme(currentTheme(), false);
+
+      button.addEventListener("click", function () {
+        applyTheme(currentTheme() === "dark" ? "light" : "dark", true);
+      });
+
+      try {
+        window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function (event) {
+          var saved = null;
+          try { saved = localStorage.getItem("gstone-theme"); } catch (e) {}
+          if (saved !== "light" && saved !== "dark") {
+            applyTheme(event.matches ? "dark" : "light", false);
+          }
+        });
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# Internal briefs, trackers, and notes
+CODY-BRIEF-*.md
+*.ods
+*.ods.*
+*.bak
+*.bak-*
+BOTS.md
+*~
+
+# Local editor folders
+.claude/
+.cursor/
+
+# Local temp files
+*.tmp
+*.swp
+.DS_Store
