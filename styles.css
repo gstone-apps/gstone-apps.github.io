@@ -10,9 +10,9 @@
   --badge-bg: #e4eef0;
   --badge-text: #1b3d3a;
   --shadow: 0 10px 28px rgba(27, 35, 41, 0.08);
-  --header-bg: #1b2329;
-  --header-text: #f4f7f8;
-  --header-muted: #d5dee4;
+  --header-bg: #0f766e;
+  --header-text: #ffffff;
+  --header-muted: #e6fffb;
   --focus: #0d8f82;
   --media-bg: #dfe6ea;
   --radius: 18px;
@@ -30,9 +30,9 @@
   --badge-bg: #24343a;
   --badge-text: #d7f6f1;
   --shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
-  --header-bg: #0c1013;
-  --header-text: #f4f7f8;
-  --header-muted: #c5d0d6;
+  --header-bg: #0f766e;
+  --header-text: #ffffff;
+  --header-muted: #e6fffb;
   --focus: #2ad4bf;
   --media-bg: #141b20;
 }
@@ -149,9 +149,9 @@ a:hover {
 .theme-toggle {
   flex: 0 0 auto;
   margin-top: 0.2rem;
-  border: 1px solid #4d5d68;
-  background: #243038;
-  color: #f4f7f8;
+  border: 1px solid #ffffff;
+  background: transparent;
+  color: #ffffff;
   border-radius: 999px;
   padding: 0.7rem 1.05rem;
   font: inherit;
@@ -160,7 +160,12 @@ a:hover {
 }
 
 .theme-toggle:hover {
-  border-color: var(--accent);
+  border-color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.theme-toggle:focus-visible {
+  outline-color: #ffffff;
 }
 
 main {
