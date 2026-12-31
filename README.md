@@ -10,10 +10,11 @@ Open `index.html` in a browser, or serve this folder with any static file server
 
 ## Apps
 
-- [gStone Sound Equaliser](https://github.com/gstone-apps/gstone-sound-equaliser)
 - [gStone Sticky Notes](https://github.com/gstone-apps/gstone-sticky-notes)
-- [gStone WoT Replay Player](https://github.com/gstone-apps/gstone-wot-replay-player)
+- [gStone Sound Equaliser](https://github.com/gstone-apps/gstone-sound-equaliser)
+- [gStone Hardware Audit](https://github.com/gstone-apps/gstone-hardware-audit)
 - [gStone IP Widget](https://github.com/gstone-apps/gstone-ip-widget)
+- [gStone WoT Replay Player](https://github.com/gstone-apps/gstone-wot-replay-player)
 
 ## Support
 
