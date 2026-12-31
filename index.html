@@ -46,7 +46,30 @@
       <h2 id="apps-heading" class="visually-hidden">Apps</h2>
       <div class="app-grid">
 
-        <article class="card">
+        <article class="card card-featured">
+          <div class="card-media">
+            <img class="shot" src="assets/gstone-sticky-notes.png" width="1740" height="730" alt="Several gStone Sticky Notes windows in different colours on a desktop.">
+          </div>
+          <div class="card-body">
+            <p class="featured-label">Featured</p>
+            <div class="card-title-row">
+              <img class="app-icon" src="assets/gstone-sticky-notes.svg" width="56" height="56" alt="">
+              <h3>gStone Sticky Notes</h3>
+            </div>
+            <ul class="badges">
+              <li>Linux</li>
+              <li>AppImage</li>
+            </ul>
+            <p>Free, feature-rich desktop sticky notes for Linux — fast, clean, and stays out of your way until you need it.</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/gstone-apps/gstone-sticky-notes/releases/latest">Download (v1.34.8)</a>
+              <a class="btn" href="https://github.com/gstone-apps/gstone-sticky-notes">GitHub</a>
+              <a class="btn" href="https://www.appimagehub.com/p/2384737/">AppImageHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-wide">
           <div class="card-media">
             <img class="shot shot-dark" src="assets/gstone-sound-equaliser-dark.png" width="760" height="692" alt="gStone Sound Equaliser in the dark theme, showing the 10-band sliders, balance control, and presets.">
             <img class="shot shot-light" src="assets/gstone-sound-equaliser-light.png" width="760" height="692" alt="gStone Sound Equaliser in the light theme, showing the 10-band sliders, balance control, and presets.">
@@ -71,50 +94,33 @@
           </div>
         </article>
 
-        <article class="card">
-          <div class="card-media">
-            <img class="shot" src="assets/gstone-sticky-notes.png" width="1740" height="730" alt="Several gStone Sticky Notes windows in different colours on a desktop.">
-          </div>
+        <article class="card card-wide card-hardware">
           <div class="card-body">
             <div class="card-title-row">
-              <img class="app-icon" src="assets/gstone-sticky-notes.svg" width="56" height="56" alt="">
-              <h3>gStone Sticky Notes</h3>
+              <img class="app-icon" src="assets/gstone-hardware-audit.svg" width="56" height="56" alt="">
+              <h3>gStone Hardware Audit</h3>
             </div>
             <ul class="badges">
               <li>Linux</li>
               <li>AppImage</li>
+              <li>GPLv3</li>
             </ul>
-            <p>Free, feature-rich desktop sticky notes for Linux — fast, clean, and stays out of your way until you need it.</p>
+            <p>A hardware audit and insurance list for your home computers and kit. It scans this computer — the PC, drives, screens, network cards, USB drives, Bluetooth headphones and speakers, and wireless keyboards and mice — with serial numbers where they can be read. It finds devices on your home network. A double-click collector on an exFAT USB stick or cloud folder gathers details from your other Linux computers. Print an insurance-ready PDF of the whole list or one machine, and back up your list. Private by design: nothing is sent to the internet. Linux only for now. Free, GPLv3.</p>
             <div class="card-actions">
-              <a class="btn btn-primary" href="https://github.com/gstone-apps/gstone-sticky-notes/releases/latest">Download (v1.34.8)</a>
-              <a class="btn" href="https://github.com/gstone-apps/gstone-sticky-notes">GitHub</a>
-              <a class="btn" href="https://www.appimagehub.com/p/2384737/">AppImageHub</a>
+              <a class="btn btn-primary" href="https://github.com/gstone-apps/gstone-hardware-audit/releases/latest">Download (v1.11)</a>
+              <a class="btn" href="https://github.com/gstone-apps/gstone-hardware-audit">GitHub</a>
             </div>
+          </div>
+          <div class="card-media card-media-diagram">
+            <img class="diagram" src="assets/gstone-hardware-audit-how-it-gathers.png" width="2640" height="1280" alt="How gStone Hardware Audit gathers kit: a network scan finds devices on your home network, a collector on a USB stick gathers details from other computers, and you can add items by hand.">
+            <figure class="card-figure">
+              <img src="assets/gstone-hardware-audit-main-list-dark.png" width="1680" height="980" alt="gStone Hardware Audit main list in the dark theme, using made-up demo data for a household computer list.">
+              <figcaption>The main list, with made-up demo data.</figcaption>
+            </figure>
           </div>
         </article>
 
-        <article class="card">
-          <div class="card-media">
-            <img class="shot" src="assets/gstone-wot-replay-player.png" width="977" height="667" alt="gStone WoT Replay Player listing replay files with date, map, tank, and file name columns.">
-          </div>
-          <div class="card-body">
-            <div class="card-title-row">
-              <img class="app-icon" src="assets/gstone-wot-replay-player.svg" width="56" height="56" alt="">
-              <h3>gStone WoT Replay Player</h3>
-            </div>
-            <ul class="badges">
-              <li>Linux</li>
-              <li>Windows</li>
-            </ul>
-            <p>Simple desktop app to browse, filter, and play World of Tanks replay files without hunting through folders. <em>(Not associated with Wargaming.)</em></p>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="https://github.com/gstone-apps/gstone-wot-replay-player/releases">Releases (Linux &amp; Windows)</a>
-              <a class="btn" href="https://github.com/gstone-apps/gstone-wot-replay-player">GitHub</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
+        <article class="card card-wide">
           <div class="card-media card-media-panel">
             <img class="app-icon app-icon-large" src="assets/gstone-ip-widget.svg" width="96" height="96" alt="">
             <img class="panel-shot" src="assets/gstone-ip-widget.png" width="256" height="51" alt="gStone IP Widget on a desktop panel, showing an IPv4 address.">
@@ -137,6 +143,31 @@
         </article>
 
       </div>
+    </section>
+
+    <section class="wrap niche-apps" id="niche-apps" aria-labelledby="niche-heading">
+      <h2 id="niche-heading">World of Tanks</h2>
+      <p class="niche-note">A smaller, more specialised app.</p>
+      <article class="card card-niche">
+        <div class="card-media">
+          <img class="shot" src="assets/gstone-wot-replay-player.png" width="977" height="667" alt="gStone WoT Replay Player listing replay files with date, map, tank, and file name columns.">
+        </div>
+        <div class="card-body">
+          <div class="card-title-row">
+            <img class="app-icon" src="assets/gstone-wot-replay-player.svg" width="56" height="56" alt="">
+            <h3>gStone WoT Replay Player</h3>
+          </div>
+          <ul class="badges">
+            <li>Linux</li>
+            <li>Windows</li>
+          </ul>
+          <p>Simple desktop app to browse, filter, and play World of Tanks replay files without hunting through folders. <em>(Not associated with Wargaming.)</em></p>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/gstone-apps/gstone-wot-replay-player/releases">Releases (Linux &amp; Windows)</a>
+            <a class="btn" href="https://github.com/gstone-apps/gstone-wot-replay-player">GitHub</a>
+          </div>
+        </div>
+      </article>
     </section>
 
     <section class="wrap how-built" aria-labelledby="how-built-heading">
