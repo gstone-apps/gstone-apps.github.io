@@ -91,8 +91,12 @@ a:hover {
   z-index: 10;
 }
 
-.skip-link:focus {
+.skip-link:focus,
+.skip-link:focus-visible {
   top: 1rem;
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #10211e;
 }
 
 .visually-hidden {
